@@ -1064,6 +1064,25 @@ section {
   border-color: var(--border-strong);
 }
 
+.award-photo {
+  width: 100%;
+  margin: 0 0 1.25rem;
+  overflow: hidden;
+  background: var(--surface-2);
+  border: 1px solid var(--border-strong);
+}
+
+.award-photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+.award-photo--portrait img {
+  object-position: center 72%;
+}
+
 .award-icon {
   display: grid;
   place-items: center;
